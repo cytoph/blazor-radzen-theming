@@ -711,7 +711,11 @@ $chart-color-schemes: (
 }
 
 .rz-chart-category-tooltip {
-  transition: top 0.15s ease-out, left 0.15s ease-out, right 0.15s ease-out;
+  transition: translate 0.15s ease-out, left 0.15s ease-out, right 0.15s ease-out;
+
+  .rz-chart-tooltip {
+    position: relative;
+  }
 }
 
 .rz-chart-tooltip-appear .rz-chart-tooltip-content {

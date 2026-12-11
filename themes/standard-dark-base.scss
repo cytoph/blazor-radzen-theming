@@ -365,6 +365,7 @@ $card-flat-background-color: var(--rz-base-800) !default;
 
 $toolbar-flat-background-color: var(--rz-base-700) !default;
 $toolbar-separator-color: var(--rz-base-600) !default;
+$divider-color: var(--rz-base-700) !default;
 
 // Carousel
 $rz-carousel-pager-button-border: none !default;
@@ -831,6 +832,8 @@ $rz-virtual-keyboard-key-background-color: var(--rz-base-600) !default;
 $rz-virtual-keyboard-key-hover-background-color: var(--rz-base-500) !default;
 $rz-virtual-keyboard-key-active-background-color: var(--rz-base-700) !default;
 $rz-virtual-keyboard-key-action-background-color: var(--rz-base-700) !default;
+
+$overlay-backdrop-color: color-mix(in srgb, var(--rz-base-background-color) 85%, transparent) !default;
 
 @import 'fonts';
 @import 'components';

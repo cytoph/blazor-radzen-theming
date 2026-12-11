@@ -1,0 +1,89 @@
+$kbd-background-color: var(--rz-base-background-color) !default;
+$kbd-color: var(--rz-text-color) !default;
+$kbd-border: var(--rz-border-width) solid color-mix(in srgb, currentColor 20%, transparent) !default;
+$kbd-border-radius: var(--rz-border-radius) !default;
+$kbd-shadow: 0 1px 0 0 color-mix(in srgb, currentColor 35%, transparent) !default;
+$kbd-font-size: 0.75rem !default;
+
+.rz-shortcut-scope {
+    display: contents;
+}
+
+.rz-shortcut-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    vertical-align: middle;
+    white-space: nowrap;
+    font-size: var(--rz-kbd-font-size);
+}
+
+.rz-shortcut-label-sm {
+    font-size: calc(var(--rz-kbd-font-size) * 0.875);
+}
+
+.rz-shortcut-label-lg {
+    font-size: calc(var(--rz-kbd-font-size) * 1.25);
+}
+
+.rz-shortcut-label-then {
+    min-width: 0.25em;
+    opacity: 0.85;
+}
+
+.rz-shortcut-label-plus {
+    opacity: 0.85;
+}
+
+.rz-kbd {
+    box-sizing: border-box;
+    display: inline-block;
+    align-content: center;
+    text-align: center;
+    min-width: 1.75em;
+    height: 1.75em;
+    padding: 0 0.4em;
+    border: var(--rz-kbd-border);
+    border-radius: var(--rz-kbd-border-radius);
+    background-color: var(--rz-kbd-background-color);
+    box-shadow: var(--rz-kbd-shadow);
+    color: var(--rz-kbd-color);
+    font-family: inherit;
+    font-size: 1em;
+    font-weight: 500;
+    line-height: 1;
+    text-transform: none;
+    text-box: trim-both cap alphabetic;
+
+    abbr {
+        text-decoration: none;
+        cursor: inherit;
+    }
+}
+
+.rz-button .rz-shortcut-label {
+    margin-inline-start: 0.5rem;
+    font-size: 0.75em;
+
+    .rz-shortcut-label-then,
+    .rz-shortcut-label-plus {
+        opacity: 1;
+    }
+
+    .rz-kbd {
+        min-width: 1.5em;
+        height: 1.5em;
+        border-color: color-mix(in srgb, currentColor 70%, transparent);
+        background-color: transparent;
+        box-shadow: none;
+        color: inherit;
+    }
+}
+
+.rz-button .rz-shortcut-label-sm {
+    font-size: calc(0.75em * 0.875);
+}
+
+.rz-button .rz-shortcut-label-lg {
+    font-size: calc(0.75em * 1.25);
+}

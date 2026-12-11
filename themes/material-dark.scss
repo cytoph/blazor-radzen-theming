@@ -469,6 +469,7 @@ $toolbar-flat-background-color: var(--rz-base-700) !default;
 $toolbar-shadow: var(--rz-shadow-1) !default;
 $toolbar-border: var(--rz-border-base-500) !default;
 $toolbar-separator-color: var(--rz-base-400) !default;
+$divider-color: var(--rz-base-600) !default;
 $toolbar-popup-background-color: var(--rz-base-600) !default;
 $toolbar-popup-border: none !default;
 $toolbar-popup-shadow: var(--rz-shadow-4) !default;
@@ -1587,6 +1588,8 @@ $rz-virtual-keyboard-key-background-color: var(--rz-base-600) !default;
 $rz-virtual-keyboard-key-hover-background-color: var(--rz-base-500) !default;
 $rz-virtual-keyboard-key-active-background-color: var(--rz-base-700) !default;
 $rz-virtual-keyboard-key-action-background-color: var(--rz-base-700) !default;
+
+$overlay-backdrop-color: color-mix(in srgb, var(--rz-base-background-color) 80%, transparent) !default;
 
 @import 'fonts';
 @import 'components';

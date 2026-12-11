@@ -123,6 +123,32 @@
   --rz-alert-icon-margin: #{$alert-icon-margin};
   --rz-alert-icon-size: #{$alert-icon-size};
 
+  /* Avatar */
+  --rz-avatar-size: #{$avatar-size};
+  --rz-avatar-xs-size: #{$avatar-xs-size};
+  --rz-avatar-sm-size: #{$avatar-sm-size};
+  --rz-avatar-lg-size: #{$avatar-lg-size};
+  --rz-avatar-xl-size: #{$avatar-xl-size};
+  --rz-avatar-border-radius: #{$avatar-border-radius};
+  --rz-avatar-rounded-border-radius: #{$avatar-rounded-border-radius};
+  --rz-avatar-font-scale: #{$avatar-font-scale};
+  --rz-avatar-icon-scale: #{$avatar-icon-scale};
+  --rz-avatar-font-weight: #{$avatar-font-weight};
+  --rz-avatar-focus-outline: #{$avatar-focus-outline};
+  --rz-avatar-focus-outline-offset: #{$avatar-focus-outline-offset};
+  --rz-avatar-group-overlap: #{$avatar-group-overlap};
+  --rz-avatar-group-border-width: #{$avatar-group-border-width};
+  --rz-avatar-group-border-color: #{$avatar-group-border-color};
+  --rz-avatar-status-scale: #{$avatar-status-scale};
+  --rz-avatar-status-border: #{$avatar-status-border};
+  --rz-avatar-status-online-color: #{$avatar-status-online-color};
+  --rz-avatar-status-away-color: #{$avatar-status-away-color};
+  --rz-avatar-status-busy-color: #{$avatar-status-busy-color};
+  --rz-avatar-status-offline-color: #{$avatar-status-offline-color};
+  --rz-avatar-group-popup-background-color: #{$avatar-group-popup-background-color};
+  --rz-avatar-group-popup-shadow: #{$avatar-group-popup-shadow};
+  --rz-avatar-group-popup-padding: #{$avatar-group-popup-padding};
+
   /* Badge */
   --rz-badge-border-radius: #{$badge-border-radius};
   --rz-badge-pill-border-radius: #{$badge-pill-border-radius};
@@ -1050,6 +1076,7 @@
   --rz-profile-menu-item-hover-background-color: #{$profile-menu-item-hover-background-color};
   --rz-profile-menu-item-focus-outline: #{$profile-menu-item-focus-outline};
   --rz-profile-menu-item-focus-outline-offset: #{$profile-menu-item-focus-outline-offset};
+  --rz-profile-menu-toggle-gap: #{$profile-menu-toggle-gap};
   --rz-profile-menu-item-icon-width: #{$profile-menu-item-icon-width};
   --rz-profile-menu-item-icon-height: #{$profile-menu-item-icon-height};
   --rz-profile-menu-item-icon-font-size: #{$profile-menu-item-icon-font-size};
@@ -1382,6 +1409,17 @@
   --rz-tabs-close-border-radius: #{$tabs-close-border-radius};
   --rz-tabs-close-hover-background-color: #{$tabs-close-hover-background-color};
 
+  --rz-divider-color: #{$divider-color};
+  --rz-divider-thickness: #{$divider-thickness};
+  --rz-divider-line-style: #{$divider-line-style};
+  --rz-divider-gap: #{$divider-gap};
+  --rz-divider-inset: #{$divider-inset};
+  --rz-divider-content-gap: #{$divider-content-gap};
+  --rz-divider-content-offset: #{$divider-content-offset};
+  --rz-divider-content-color: #{$divider-content-color};
+  --rz-divider-content-font-size: #{$divider-content-font-size};
+  --rz-divider-vertical-min-size: #{$divider-vertical-min-size};
+
   /* Textarea */
   --rz-text-area-padding-block: #{$text-area-padding-block};
   --rz-text-area-padding-inline: #{$text-area-padding-inline};
@@ -1433,6 +1471,11 @@
   --rz-timespanpicker-panel-field-min-width: #{$timespanpicker-panel-field-min-width};
   --rz-timespanpicker-unit-label-color: #{$timespanpicker-unit-label-color};
 
+  --rz-highlighter-match-background-color: #{$highlighter-match-background-color};
+  --rz-highlighter-match-color: #{$highlighter-match-color};
+  --rz-highlighter-match-font-weight: #{$highlighter-match-font-weight};
+  --rz-highlighter-match-border-radius: #{$highlighter-match-border-radius};
+
   /* Toc */
   --rz-toc-link-padding-block: #{$rz-toc-link-padding-block};
   --rz-toc-link-padding-inline: #{$rz-toc-link-padding-inline};
@@ -1464,6 +1507,15 @@
   --rz-toc-horizontal-link-selected-background-color: #{$rz-toc-horizontal-link-selected-background-color};
   --rz-toc-link-selected-indicator-border-radius: #{$rz-toc-link-selected-indicator-border-radius};
 
+  --rz-overlay-backdrop-color: #{$overlay-backdrop-color};
+  --rz-overlay-backdrop-blur: #{$overlay-backdrop-blur};
+  --rz-overlay-content-color: #{$overlay-content-color};
+  --rz-overlay-content-gap: #{$overlay-content-gap};
+  --rz-overlay-content-font-size: #{$overlay-content-font-size};
+  --rz-overlay-content-padding: #{$overlay-content-padding};
+  --rz-overlay-transition-duration: #{$overlay-transition-duration};
+  --rz-overlay-zindex: #{$overlay-zindex};
+
   /* Tooltip */
   --rz-tooltip-background-color: #{$tooltip-background-color};
   --rz-tooltip-color: #{$tooltip-color};
@@ -1471,6 +1523,13 @@
   --rz-tooltip-padding: #{$tooltip-padding};
   --rz-tooltip-border-radius: #{$tooltip-border-radius};
   --rz-tooltip-font-size: #{$tooltip-font-size};
+
+  --rz-kbd-background-color: #{$kbd-background-color};
+  --rz-kbd-color: #{$kbd-color};
+  --rz-kbd-border: #{$kbd-border};
+  --rz-kbd-border-radius: #{$kbd-border-radius};
+  --rz-kbd-shadow: #{$kbd-shadow};
+  --rz-kbd-font-size: #{$kbd-font-size};
 
   /* Tree */
   --rz-tree-background-color: #{$tree-background-color};
@@ -1520,6 +1579,8 @@
   --rz-toolbar-popup-border: #{$toolbar-popup-border};
   --rz-toolbar-popup-border-radius: #{$toolbar-popup-border-radius};
   --rz-toolbar-popup-shadow: #{$toolbar-popup-shadow};
+
+  --rz-button-group-gap: #{$button-group-gap};
 
   /* Spreadsheet */
   --rz-spreadsheet-tab-font-size: #{$spreadsheet-tab-font-size};
